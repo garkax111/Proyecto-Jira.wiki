@@ -11,6 +11,9 @@ Los colores que se usaran en el programa y en el cual se basaran son los siguien
 
 El tipo de letra que se usara para la aplicacion es Open Sans.
 
+Casos de uso detallado:
+https://docs.google.com/document/d/1528cqcDAwSTwHb2jtrM6czeUuzpC-rhqE5w3TJT32dE/edit
+
 Este es el logotipo que se usara en el programa:
 
 ![Logo](https://github.com/garkax111/Proyecto-Jira/assets/143475156/3727b192-05bb-4019-9538-edcd383f5fef)
